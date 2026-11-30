@@ -10,9 +10,8 @@ A modular Jupyter notebook pipeline for loading, transforming, analysing, and ex
 
 | File | Description |
 |------|-------------|
-| `Image_Processor.ipynb` | Main processing pipeline notebook |
+| `ImageProcessor.ipynb` | Main processing pipeline notebook |
 | `requirements.txt` | Python package dependencies |
-| `.gitignore` | Git ignore rules |
 
 ---
 
